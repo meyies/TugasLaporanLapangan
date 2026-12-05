@@ -1,5 +1,8 @@
 # 📋 Aplikasi Laporan Kondisi Lapangan
 
+> **Nama :** Naufal Maulana Syahputra  
+> **NPM :** 41155050240011
+
 Aplikasi mobile pencatatan dan pemantauan kondisi lapangan berbasis **React Native (Expo)** dan **TypeScript** dengan penyimpanan lokal **SQLite** (*offline-first*). Dirancang untuk memudahkan petugas lapangan mendokumentasikan titik pantau, tingkat risiko kondisi, dan catatan temuan tanpa bergantung pada koneksi internet.
 
 ![Expo](https://img.shields.io/badge/Expo-SDK%2051%2B-000020?style=flat-square&logo=expo&logoColor=white)
